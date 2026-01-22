@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+Flask
+pytest
+pytest-cov
+flake8
+pylint
+black
+isort
+safety
+bandit
+Werkzeug
